@@ -1,0 +1,109 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0A14"/>
+      <stop offset="100%" stop-color="#0D0D1F"/>
+    </linearGradient>
+    <linearGradient id="scanline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FFD4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00FFD4" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#00FFD4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFCC00"/>
+      <stop offset="60%" stop-color="#FF8800"/>
+      <stop offset="100%" stop-color="#FF4444"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1A1A2E" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#grid)" opacity="0.5"/>
+
+  <!-- Linha de scan decorativa atravessando o topo -->
+  <rect x="0" y="96" width="1280" height="2" fill="url(#scanline)"/>
+
+  <!-- Eyebrow -->
+  <text x="80" y="74" font-family="Consolas, 'JetBrains Mono', monospace" font-size="15" fill="#445566" letter-spacing="3">PROJETO DE CIBERSEGURANÇA · CÓDIGO ABERTO</text>
+
+  <!-- Título principal -->
+  <text x="78" y="190" font-family="Consolas, 'JetBrains Mono', monospace" font-size="64" font-weight="bold" fill="#FFFFFF">Detector de</text>
+  <text x="78" y="262" font-family="Consolas, 'JetBrains Mono', monospace" font-size="64" font-weight="bold" fill="#FF4444" filter="url(#glow)">Golpes</text>
+
+  <!-- Subtítulo -->
+  <text x="80" y="306" font-family="Consolas, 'JetBrains Mono', monospace" font-size="19" fill="#AAAACC">Analisa mensagens de WhatsApp, SMS e e-mail e revela</text>
+  <text x="80" y="332" font-family="Consolas, 'JetBrains Mono', monospace" font-size="19" fill="#AAAACC">os sinais clássicos de golpe antes que seja tarde.</text>
+
+  <!-- Badges de stack -->
+  <g font-family="Consolas, monospace" font-size="13" font-weight="bold">
+    <rect x="80" y="368" width="92" height="30" rx="4" fill="#12122A" stroke="#00FFD4" stroke-width="1"/>
+    <text x="126" y="388" fill="#00FFD4" text-anchor="middle">PYTHON 3</text>
+
+    <rect x="182" y="368" width="84" height="30" rx="4" fill="#12122A" stroke="#00FFD4" stroke-width="1"/>
+    <text x="224" y="388" fill="#00FFD4" text-anchor="middle">TKINTER</text>
+
+    <rect x="276" y="368" width="156" height="30" rx="4" fill="#12122A" stroke="#44FF88" stroke-width="1"/>
+    <text x="354" y="388" fill="#44FF88" text-anchor="middle">ZERO DEPENDÊNCIAS</text>
+  </g>
+
+  <!-- ════════ Painel simulado do app (elemento de assinatura) ════════ -->
+  <g>
+    <rect x="780" y="120" width="430" height="400" rx="14" fill="#101022" stroke="#22223A" stroke-width="1.5"/>
+
+    <!-- barra de título da janela -->
+    <rect x="780" y="120" width="430" height="40" rx="14" fill="#16162C"/>
+    <circle cx="804" cy="140" r="6" fill="#FF5F56"/>
+    <circle cx="824" cy="140" r="6" fill="#FFBD2E"/>
+    <circle cx="844" cy="140" r="6" fill="#27C93F"/>
+    <text x="995" y="145" font-family="Consolas, monospace" font-size="13" fill="#667" text-anchor="end">🛡️ detector_golpes.py</text>
+
+    <!-- mensagem analisada -->
+    <text x="806" y="186" font-family="Consolas, monospace" font-size="12" fill="#00FFD4" font-weight="bold">MENSAGEM RECEBIDA</text>
+    <rect x="806" y="198" width="378" height="64" rx="6" fill="#0B0B18"/>
+    <text x="818" y="218" font-family="Consolas, monospace" font-size="12" fill="#E0E0FF">🚨 Sua conta foi BLOQUEADA. Confirme</text>
+    <text x="818" y="236" font-family="Consolas, monospace" font-size="12" fill="#E0E0FF">sua senha agora em bradesc0-seg.tk</text>
+    <text x="818" y="254" font-family="Consolas, monospace" font-size="12" fill="#E0E0FF">ou sua conta será encerrada em 24h.</text>
+
+    <!-- veredito -->
+    <text x="806" y="300" font-family="Consolas, monospace" font-size="20" font-weight="bold" fill="#FF4444">🔴 ALTA CHANCE DE GOLPE</text>
+    <text x="806" y="324" font-family="Consolas, monospace" font-size="13" fill="#778" >Score de risco</text>
+    <text x="1184" y="324" font-family="Consolas, monospace" font-size="13" fill="#FF4444" text-anchor="end" font-weight="bold">95/100</text>
+
+    <!-- barra de score -->
+    <rect x="806" y="332" width="378" height="14" rx="7" fill="#1A1A2E"/>
+    <rect x="806" y="332" width="359" height="14" rx="7" fill="url(#barGrad)"/>
+
+    <!-- categorias detectadas -->
+    <text x="806" y="372" font-family="Consolas, monospace" font-size="12" fill="#00FFD4" font-weight="bold">ALERTAS ENCONTRADOS</text>
+
+    <rect x="806" y="384" width="6" height="6" fill="#FF4444"/>
+    <text x="820" y="390" font-family="Consolas, monospace" font-size="12" fill="#CCCCDD">Golpe Bancário/Financeiro</text>
+
+    <rect x="806" y="406" width="6" height="6" fill="#FF8800"/>
+    <text x="820" y="412" font-family="Consolas, monospace" font-size="12" fill="#CCCCDD">Urgência Falsa</text>
+
+    <rect x="806" y="428" width="6" height="6" fill="#FF8800"/>
+    <text x="820" y="434" font-family="Consolas, monospace" font-size="12" fill="#CCCCDD">Link Suspeito</text>
+
+    <rect x="806" y="450" width="6" height="6" fill="#FFCC00"/>
+    <text x="820" y="456" font-family="Consolas, monospace" font-size="12" fill="#CCCCDD">Pressão Psicológica</text>
+
+    <!-- rodapé do painel -->
+    <line x1="806" y1="478" x2="1184" y2="478" stroke="#22223A" stroke-width="1"/>
+    <text x="806" y="500" font-family="Consolas, monospace" font-size="11" fill="#556" >💡 Bancos nunca pedem senha por mensagem.</text>
+  </g>
+
+  <!-- Rodapé esquerdo -->
+  <text x="80" y="588" font-family="Consolas, monospace" font-size="14" fill="#445566">github.com/seu-usuario/detector-de-golpes</text>
+  <text x="80" y="612" font-family="Consolas, monospace" font-size="13" fill="#33394A">feito para proteger quem você ama.</text>
+</svg>
